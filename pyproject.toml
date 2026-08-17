@@ -1,0 +1,21 @@
+[project]
+name = "ml-dl-train"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.1",
+    "torch>=2.13.0",
+    "torchaudio>=2.11.0",
+    "torchvision>=0.28.0",
+]
+
+[tool.uv.sources]
+torch = { index = "cu126" }
+torchvision = { index = "cu126" }
+torchaudio = { index = "cu126" }
+
+[[tool.uv.index]]
+name = "cu126"
+url = "https://download.pytorch.org/whl/cu126"
